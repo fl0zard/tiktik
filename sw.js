@@ -1,5 +1,5 @@
 // İnternet varsa güncel sürümü alır, yoksa kayıtlı kopyayı açar.
-const CACHE = 'tiktik-6';
+const CACHE = 'tiktik-7';
 const FILES = ['./', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n.startsWith('tiktik-') && n !== CACHE).map(n => caches.delete(n)))).then(() => self.clients.claim())));
