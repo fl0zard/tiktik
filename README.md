@@ -11,15 +11,6 @@ iPhone'un arkasına iki kez dokun, gelirini, giderini ya da ödemeni yaz, kaydet
 
 Kayıtlar sadece kullanan kişinin telefonunda durur. GitHub'a ya da başka bir yere gönderilmez.
 
-## Yayınlama (bir kez)
-
-1. GitHub'da **Public** bir depo aç, adı `tiktik` olsun.
-2. **Add file › Upload files** ile bu klasördeki dosyaların hepsini yükle, **Commit changes** de. Dosyalar bir alt klasörde değil, doğrudan deponun içinde olmalı.
-3. **Settings › Pages** bölümünde Branch olarak `main` ve `/ (root)` seç, **Save** de.
-4. Birkaç dakika sonra uygulama şu adreste açılır: `https://KULLANICI-ADIN.github.io/tiktik/`
-
-Arkadaşına bu adresi gönder.
-
 ## iPhone'a kurma (herkes kendi telefonunda)
 
 1. Adresi **Safari**'de aç, **Paylaş › Ana Ekrana Ekle** de. "Web uygulaması olarak aç" görünüyorsa açık kalsın.
